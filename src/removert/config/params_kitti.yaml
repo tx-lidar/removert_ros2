@@ -1,0 +1,42 @@
+removert:
+  ros__parameters:
+    isScanFileKITTIFormat: true
+    pointcloud_topic: /os1_points
+
+    saveMapPCD: true
+    saveCleanScansPCD: true
+    save_pcd_directory: "/home/user/Desktop/data/kitti09/removert/results/"
+
+    sequence_scan_dir: "/media/user/GS1TB/KITTI/dataset/sequences/09/velodyne/"
+    sequence_pose_path: "/media/user/GS1TB/KITTI/dataset/sequences/09/poses.txt"
+
+    sequence_vfov: 50.0
+    sequence_hfov: 360.0
+
+    ExtrinsicLiDARtoPoseBase:
+      [-1.857e-03, -9.999e-01, -8.039e-03, -4.784e-03,
+       -6.481e-03,  8.0518e-03, -9.999e-01, -7.337e-02,
+        9.999e-01, -1.805e-03, -6.496e-03, -3.339e-01,
+        0.0,        0.0,        0.0,        1.0]
+
+    use_keyframe_gap: true
+    keyframe_gap: 5
+
+    start_idx: 1300
+    end_idx: 1600
+
+    clean_for_all_scan: false
+    batch_size: 150
+    valid_ratio_to_save: 0.75
+
+    remove_resolution_list: [2.5, 2.0, 1.5]
+    revert_resolution_list: [1.0, 0.9, 0.8, 0.7]
+
+    downsample_voxel_size: 0.05
+    num_nn_points_within: 2
+    dist_nn_points_within: 0.1
+
+    num_omp_cores: 16
+
+    rimg_color_min: 0.0
+    rimg_color_max: 20.0
